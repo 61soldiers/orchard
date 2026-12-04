@@ -37,8 +37,8 @@ type Package struct {
 var Pins = map[string]map[string]Package{
 	"x86_64": {
 		"kernel": {
-			URL:    "https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/linux-virt-6.18.60-r0.apk",
-			SHA256: "3ff658cf5aada14687238527f48526cef7a75ac8c673fc597f3a65791c86a25e",
+			URL:    "https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/linux-virt-6.18.66-r0.apk",
+			SHA256: "db0e5f5b808c54e45412ed54b198a3116af107f33f0790a710837e75336bfe41",
 		},
 		"busybox": {
 			URL:    "https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/busybox-static-1.37.0-r31.apk",
@@ -47,8 +47,8 @@ var Pins = map[string]map[string]Package{
 	},
 	"aarch64": {
 		"kernel": {
-			URL:    "https://dl-cdn.alpinelinux.org/alpine/v3.24/main/aarch64/linux-virt-6.18.60-r0.apk",
-			SHA256: "b931f14a93634469cc8930afe5d6837361325456b620b94e970bb981d841c99c",
+			URL:    "https://dl-cdn.alpinelinux.org/alpine/v3.24/main/aarch64/linux-virt-6.18.66-r0.apk",
+			SHA256: "f611b27c9cc359419409febd3b7776bab726def96c5a881a41be214b546cc46e",
 		},
 		"busybox": {
 			URL:    "https://dl-cdn.alpinelinux.org/alpine/v3.24/main/aarch64/busybox-static-1.37.0-r31.apk",
